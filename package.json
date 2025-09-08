@@ -2,9 +2,9 @@
   "type": "module",
   "name": "practica2",
   "version": "1.0.0",
-  "description": "Practica 2 LOGIN",
+  "description": "Tarea 2 practica en clase",
   "license": "ISC",
-  "author": "Jhony",
+  "author": "Danilo Bulux",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
